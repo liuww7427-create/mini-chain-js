@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Wallet UI</title>
+<style>
+ body{font-family:Arial;padding:20px;background:#eef2f5;}
+ input,button{padding:10px;margin:5px;}
+ .card{background:white;padding:20px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.1);margin-bottom:20px;}
+</style>
+</head>
+<body>
+<h1>Wallet UI</h1>
+
+<div class="card">
+  <button onclick="createWallet()">创建钱包</button>
+  <pre id="wallet"></pre>
+</div>
+
+<div class="card">
+  <h3>查询余额</h3>
+  <input id="addr" placeholder="地址" />
+  <button onclick="checkBalance()">查询</button>
+  <pre id="balance"></pre>
+</div>
+
+<div class="card">
+  <h3>发送交易</h3>
+  <input id="fromPub" placeholder="公钥 PEM" />
+  <input id="priv" placeholder="私钥 PEM" />
+  <input id="to" placeholder="接收地址" />
+  <input id="amount" placeholder="金额" />
+  <button onclick="sendTx()">发送交易</button>
+  <pre id="tx"></pre>
+</div>
+
+<script src="wallet-ui.js"></script>
+</body>
+</html>
